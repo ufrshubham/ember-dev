@@ -57,7 +57,7 @@ class Grid extends PositionComponent with HasGameRef<MyGame> {
           case CellType.wall:
             add(
               SpriteComponent.fromImage(
-                gameRef.images.fromCache('Wall.png'),
+                gameRef.images.fromCache('assets/images/Wall.png'),
                 size: tileSize,
                 position: tileSize.clone()
                   ..multiply(
@@ -70,7 +70,7 @@ class Grid extends PositionComponent with HasGameRef<MyGame> {
             add(
               Ember(
                 animation: SpriteSheet(
-                  image: gameRef.images.fromCache('ember.png'),
+                  image: gameRef.images.fromCache('assets/images/ember.png'),
                   srcSize: Vector2.all(16),
                 ).createAnimation(row: 0, stepTime: 0.1),
                 size: tileSize,
@@ -84,7 +84,7 @@ class Grid extends PositionComponent with HasGameRef<MyGame> {
           case CellType.block:
             add(
               SpriteComponent.fromImage(
-                gameRef.images.fromCache('Block.png'),
+                gameRef.images.fromCache('assets/images/Block.png'),
                 size: tileSize,
                 position: tileSize.clone()
                   ..multiply(
@@ -96,7 +96,7 @@ class Grid extends PositionComponent with HasGameRef<MyGame> {
           case CellType.target:
             add(
               SpriteComponent.fromImage(
-                gameRef.images.fromCache('Target.png'),
+                gameRef.images.fromCache('assets/images/Target.png'),
                 size: tileSize,
                 position: tileSize.clone()
                   ..multiply(

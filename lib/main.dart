@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 
 void main() {
   runApp(
-    GameWidget.controlled(
+    GameWidget.managed(
       gameFactory: () => MyGame(),
     ),
   );

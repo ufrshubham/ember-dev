@@ -27,10 +27,10 @@ class MyGame extends FlameGame with HasKeyboardHandlerComponents {
     // debugMode = true;
 
     await images.loadAll([
-      'Wall.png',
-      'Block.png',
-      'ember.png',
-      'Target.png',
+      'assets/images/Wall.png',
+      'assets/images/Block.png',
+      'assets/images/ember.png',
+      'assets/images/Target.png',
     ]);
 
     world.add(
